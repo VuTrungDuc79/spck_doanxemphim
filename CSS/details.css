@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.header {
+    border-bottom: 1px solid #ddd;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+.logo img {
+    width: 120px;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+
+.product-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.product-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.product-image img {
+    width: 100%;
+}
+
+.product-info h1 {
+    font-size: 28px;
+}
+
+.price {
+    font-size: 24px;
+    color: red;
+    margin: 10px 0;
+}
+
+.rating {
+    margin-bottom: 20px;
+}
+
+.sizes button {
+    padding: 8px 15px;
+    margin: 5px 5px 5px 0;
+    border: 1px solid #000;
+    background: none;
+    cursor: pointer;
+}
+
+.colors {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.color {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+.color.purple { background: purple; }
+.color.red { background: red; }
+
+.qty {
+    width: 70px;
+    padding: 6px;
+    margin: 10px 0 20px;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 15px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.description {
+    margin-top: 60px;
+    line-height: 1.8;
+}
+
+.description ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* FOOTER */
+.footer {
+    border-top: 1px solid #eee;
+    padding: 60px 40px 30px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.email-box {
+    display: flex;
+    border-bottom: 2px solid #000;
+}
+
+.email-box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 8px 0;
+}
+
+.email-box button {
+    border: none;
+    background: none;
+    font-size: 18px;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+}
